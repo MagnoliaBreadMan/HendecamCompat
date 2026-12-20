@@ -1,0 +1,18 @@
+Items: {
+	UraniumTestScythe: {
+		DisplayName: Uranium Test Scythe
+		Tooltip: ballfart.com
+	}
+
+	SteelShield: {
+		Tooltip: Generates a 17 life shield
+		DisplayName: Steel Shield
+	}
+
+	FireDiamondRing: {
+		DisplayName: Fire Diamond Ring
+		Tooltip: 4% Stupid Damage
+	}
+}
+
+Projectiles.UraniumTestScytheProj.DisplayName: Uranium Test Scythe Proj

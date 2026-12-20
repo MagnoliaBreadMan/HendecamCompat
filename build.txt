@@ -1,0 +1,6 @@
+displayName = Hendecam Ultimate Crossmod
+author = breadmanmag
+version = 0.1
+modReferences = HendecamMod
+weakReferences = ThoriumMod
+sortAfter = ThoriumMod
