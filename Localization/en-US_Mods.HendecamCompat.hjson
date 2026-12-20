@@ -11,7 +11,7 @@ Items: {
 
 	FireDiamondRing: {
 		DisplayName: Fire Diamond Ring
-		Tooltip: 4% Stupid Damage
+		Tooltip: +2 Stupid Damage
 	}
 }
 

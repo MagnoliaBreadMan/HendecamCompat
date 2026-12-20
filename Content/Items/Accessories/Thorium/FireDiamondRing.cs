@@ -8,12 +8,11 @@ using Terraria.ModLoader;
 
 namespace HendecamCompat.Content.Items.Accessories.Thorium;
 
+[ExtendsFromMod("ThoriumMod")]
+[JITWhenModsEnabled("ThoriumMod")]
 public class FireDiamondRing : ModItem
 {
-
-    public static readonly int AdditiveStupidDamageBonus = 4;
-
-    public override LocalizedText Tooltip => base.Tooltip.WithFormatArgs(AdditiveStupidDamageBonus);
+    public override LocalizedText Tooltip => base.Tooltip.WithFormatArgs(2);
 
     public override void SetDefaults()
     {
@@ -26,7 +25,7 @@ public class FireDiamondRing : ModItem
 
     public override void UpdateAccessory(Player player, bool hideVisual)
     {
-        player.GetDamage<StupidDamage>() += AdditiveStupidDamageBonus / 100f;
+        player.GetDamage<StupidDamage>().Flat += 2;
     }
     public override void AddRecipes()
     {

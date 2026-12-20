@@ -5,6 +5,8 @@ using ThoriumMod.Projectiles.Scythe;
 
 namespace HendecamCompat.Content.Projectiles.Thorium
 {
+    [ExtendsFromMod("ThoriumMod")]
+    [JITWhenModsEnabled("ThoriumMod")]
     public class UraniumTestScytheProj : ScythePro
     {
         public override void SafeSetDefaults()

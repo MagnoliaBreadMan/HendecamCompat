@@ -16,7 +16,6 @@
 	  </Reference>
 	</ItemGroup>
 	<ItemGroup>
-	  <Folder Include="Common\" />
 	  <Folder Include="Content\Items\Armor\" />
 	</ItemGroup>
 

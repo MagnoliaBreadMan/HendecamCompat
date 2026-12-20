@@ -23,6 +23,7 @@ namespace HendecamCompat.Content.Items.Accessories.Thorium
             Item.value = Item.sellPrice(silver: 66);
             Item.rare = ItemRarityID.Orange;
             Item.accessory = true;
+            Item.defense = 3;
         }
         public override void UpdateEquip(Player player)
         {
