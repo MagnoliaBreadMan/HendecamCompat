@@ -5,13 +5,18 @@ Items: {
 	}
 
 	SteelShield: {
-		Tooltip: Generates a 17 life shield
+		Tooltip: You constantly generate a 17 life shield.
 		DisplayName: Steel Shield
 	}
 
 	FireDiamondRing: {
 		DisplayName: Fire Diamond Ring
-		Tooltip: +2 Stupid Damage
+		Tooltip: Increases Stupid Damage by 2.
+	}
+
+	SteelBugleHorn: {
+		DisplayName: Steel Bugle Horn
+		Tooltip: ""
 	}
 }
 
