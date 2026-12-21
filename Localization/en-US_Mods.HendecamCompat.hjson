@@ -21,3 +21,4 @@ Items: {
 }
 
 Projectiles.UraniumTestScytheProj.DisplayName: Uranium Test Scythe Proj
+DamageClasses.RangedSymphonicDamage.DisplayName: Ranged Symphonic Damage
