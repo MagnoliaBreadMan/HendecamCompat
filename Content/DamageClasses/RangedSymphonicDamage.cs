@@ -48,9 +48,9 @@ public class RangedSymphonicDamage : DamageClass
     {
         if (damageClass == Generic)
             return true;
-        if (damageClass == Summon)
+        if (damageClass == Ranged)
             return true;
-        if (damageClass == Magic)
+        if (damageClass == BardDamage.Instance)
             return true;
 
         return false;
