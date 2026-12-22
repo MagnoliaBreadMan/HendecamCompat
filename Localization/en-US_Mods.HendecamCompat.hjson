@@ -32,7 +32,7 @@ Items: {
 	SkywardenStrike: {
 		Tooltip:
 			'''
-			Shoots a special, piercing wind arrow
+			Shoots a special, piercing wind arrow and counts as a wind instrument
 			Firing gives you Aerial Attunement, increasing projectile velocity and symphonic damage
 			Can also shoot teammates to buff them with Aerial Attunement
 			'''
@@ -56,5 +56,12 @@ Buffs: {
 	AerialAttunement: {
 		Description: Increased projectile velocity and symphonic damage
 		DisplayName: Aerial Attunement
+	}
+}
+
+ClickEffect: {
+	BoomShrooms: {
+		Description: Creates an explosive mushroom mine near the point of the click
+		Name: Boom Shrooms
 	}
 }

@@ -24,16 +24,18 @@ namespace HendecamCompat.Content.Items.Weapons.Multiclass
 {
     [ExtendsFromMod("ThoriumMod")]
     [JITWhenModsEnabled("ThoriumMod")]
-    public class SkywardenStrike : ModItem
+    public class SkywardenStrike : BardItem
     {
         public override bool IsLoadingEnabled(Mod mod) => ModLoader.HasMod("ThoriumMod");
-       
+
+        public override BardInstrumentType InstrumentType => BardInstrumentType.Wind;
+
         public override void SetStaticDefaults()
         {
             Item.ResearchUnlockCount = 1;
 
         }
-        public override void SetDefaults()
+        public override void SetBardDefaults()
         {
             Item.width = 46;
             Item.height = 28;
@@ -54,11 +56,20 @@ namespace HendecamCompat.Content.Items.Weapons.Multiclass
             Item.UseSound = SoundID.Item5;
 
         }
+        public override void UpdateInventory(Player player)
+        {
+            Item.DamageType = ModContent.GetInstance<RangedSymphonicDamage>();
+        }
+
+        public override void PostUpdate()
+        {
+            Item.DamageType = ModContent.GetInstance<RangedSymphonicDamage>();
+        }
         public override void ModifyShootStats(Player player, ref Vector2 position, ref Vector2 velocity, ref int type, ref int damage, ref float knockback)
         {
             type = ModContent.ProjectileType<SkyArrow>();
         }
-        public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
+        public override bool BardShoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
         {
            
             player.AddBuff(ModContent.BuffType<AerialAttunement>(), 301);
@@ -69,6 +80,8 @@ namespace HendecamCompat.Content.Items.Weapons.Multiclass
         {
             Recipe recipe = CreateRecipe();
             recipe.AddIngredient<YewWood>(20);
+            recipe.AddIngredient<AirBar>(15);
+            recipe.AddIngredient(ItemID.SunplateBlock, 10);
             recipe.AddIngredient<IcyShard>(5);
             recipe.AddTile(TileID.Anvils);
             recipe.Register();
