@@ -21,14 +21,35 @@ Items: {
 
 	SteelClicker: {
 		DisplayName: Steel Clicker
-		Tooltip: "Click on an enemy within range and sight to damage them"
+		Tooltip: Click on an enemy within range and sight to damage them
 	}
 
 	AirClicker: {
 		DisplayName: Air Clicker
-		Tooltip: "Click on an enemy within range and sight to damage them"
+		Tooltip: Click on an enemy within range and sight to damage them
+	}
+
+	SkywardenStrike: {
+		Tooltip:
+			'''
+			Shoots a special, piercing wind arrow
+			Firing gives you Aerial Attunement, increasing projectile velocity and symphonic damage
+			Can also shoot teammates to buff them with Aerial Attunement
+			'''
+		DisplayName: Skywarden Strike
 	}
 }
 
-Projectiles.UraniumTestScytheProj.DisplayName: Uranium Test Scythe Proj
-DamageClasses.RangedSymphonicDamage.DisplayName: Ranged Symphonic Damage
+Projectiles: {
+	UraniumTestScytheProj.DisplayName: Uranium Test Scythe Proj
+	SkyArrow.DisplayName: Sky Arrow
+}
+
+DamageClasses.RangedSymphonicDamage.DisplayName: ranged+symphonic damage
+
+Buffs: {
+	AerialAttunement: {
+		Description: Increased projectile velocity and symphonic damage
+		DisplayName: Aerial Attunement
+	}
+}

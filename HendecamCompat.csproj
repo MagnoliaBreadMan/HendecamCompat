@@ -21,7 +21,6 @@
 	<ItemGroup>
 	  <Folder Include="Content\Items\Accessories\ClickerClass\" />
 	  <Folder Include="Content\Items\Armor\Thorium\" />
-	  <Folder Include="Content\Items\Weapons\Multiclass\" />
 	  <Folder Include="Content\Items\Weapons\Thrower\" />
 	</ItemGroup>
 
