@@ -14,7 +14,6 @@ namespace HendecamCompat.Content.Items.Weapons.Clicker
     [JITWhenModsEnabled("ClickerClass")]
     public class AirClicker : ModItem
     {
-        //Optional, if you only want this item to exist only when Clicker Class is enabled
         public override bool IsLoadingEnabled(Mod mod)
         {
             return ClickerCompat.ClickerClass != null;
@@ -27,10 +26,8 @@ namespace HendecamCompat.Content.Items.Weapons.Clicker
 
         public override void SetDefaults()
         {
-            //This call is mandatory as it sets common stats like useStyle which is shared between all clickers
             ClickerCompat.SetClickerWeaponDefaults(Item);
 
-            //Use these methods to adjust clicker weapon specific stats
             ClickerCompat.SetRadius(Item, 100f);
             ClickerCompat.SetColor(Item, Color.White);
             ClickerCompat.SetDust(Item, 6, 100);

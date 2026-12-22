@@ -16,7 +16,7 @@ Items: {
 
 	SteelBugleHorn: {
 		DisplayName: Steel Bugle Horn
-		Tooltip: ""
+		Tooltip: DIVERMANSAM IM GOING TO FIND YOU
 	}
 
 	SteelClicker: {
@@ -37,6 +37,11 @@ Items: {
 			Can also shoot teammates to buff them with Aerial Attunement
 			'''
 		DisplayName: Skywarden Strike
+	}
+
+	LycosporeClicker: {
+		DisplayName: Lycospore Clicker
+		Tooltip: Click on an enemy within range and sight to damage them
 	}
 }
 
