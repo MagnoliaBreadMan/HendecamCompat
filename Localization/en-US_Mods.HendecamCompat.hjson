@@ -18,6 +18,16 @@ Items: {
 		DisplayName: Steel Bugle Horn
 		Tooltip: ""
 	}
+
+	SteelClicker: {
+		DisplayName: Steel Clicker
+		Tooltip: "Click on an enemy within range and sight to damage them"
+	}
+
+	AirClicker: {
+		DisplayName: Air Clicker
+		Tooltip: "Click on an enemy within range and sight to damage them"
+	}
 }
 
 Projectiles.UraniumTestScytheProj.DisplayName: Uranium Test Scythe Proj
