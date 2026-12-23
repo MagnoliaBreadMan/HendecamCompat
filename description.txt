@@ -1,1 +1,2 @@
-Modify this file with a description of your mod.
+Hendecam Ultimate Compat aims to add compatibility items between Hendecam Mod and other mods on the workshop.
+Currently adds compat with Thorium and Clicker Class.
