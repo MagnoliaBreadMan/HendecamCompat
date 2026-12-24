@@ -1,7 +1,7 @@
-﻿using HendecamMod.Content.Buffs;
-using Terraria.ModLoader;
-using HendecamCompat.Content.Buffs;
+﻿using HendecamCompat.Content.Buffs;
 using HendecamCompat.Content.DamageClasses;
+using HendecamMod.Common.Systems.Assets;
+using HendecamMod.Content.Buffs;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using System;
@@ -10,6 +10,7 @@ using Terraria;
 using Terraria.Audio;
 using Terraria.GameContent;
 using Terraria.ID;
+using Terraria.ModLoader;
 
 
 namespace HendecamCompat.Content.Projectiles.MaybeReusable;

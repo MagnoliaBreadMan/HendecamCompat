@@ -54,7 +54,7 @@ namespace HendecamCompat.Content.Items.Weapons.Clicker
             Item.height = 22;
             Item.knockBack = 0.5f;
             Item.value = 125000;
-            Item.rare = ItemRarityID.Orange;
+            Item.rare = ItemRarityID.LightPurple;
         }
 
         public override void AddRecipes()

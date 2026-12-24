@@ -53,6 +53,11 @@ Items: {
 		DisplayName: Fission Clicker
 		Tooltip: ""
 	}
+
+	TransClicker: {
+		DisplayName: Trans Clicker
+		Tooltip: It sort of just clicked in my head
+	}
 }
 
 Projectiles: {
@@ -61,6 +66,7 @@ Projectiles: {
 	MiniRadAura.DisplayName: Mini Rad Aura
 	FissionParticle.DisplayName: Fission Particle
 	FissionSplitParticle.DisplayName: Fission Split Particle
+	GenderProj.DisplayName: Gender Proj
 }
 
 DamageClasses.RangedSymphonicDamage.DisplayName: ranged+symphonic damage
@@ -86,5 +92,10 @@ ClickEffect: {
 	AtomSplitting: {
 		Name: Atom Splitting
 		Description: Spawns Plutonium atoms that split into even more homing atoms after a little while
+	}
+
+	GenderDysphoria: {
+		Name: Gender Dysphoria
+		Description: Annoys Transphobic enemies, making them confused and poisoned
 	}
 }
