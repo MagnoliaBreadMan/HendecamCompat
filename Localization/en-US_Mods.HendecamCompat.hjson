@@ -48,12 +48,19 @@ Items: {
 		Tooltip: ""
 		DisplayName: Rad Clicker
 	}
+
+	FissionClicker: {
+		DisplayName: Fission Clicker
+		Tooltip: ""
+	}
 }
 
 Projectiles: {
 	UraniumTestScytheProj.DisplayName: Uranium Test Scythe Proj
 	SkyArrow.DisplayName: Sky Arrow
 	MiniRadAura.DisplayName: Mini Rad Aura
+	FissionParticle.DisplayName: Fission Particle
+	FissionSplitParticle.DisplayName: Fission Split Particle
 }
 
 DamageClasses.RangedSymphonicDamage.DisplayName: ranged+symphonic damage
@@ -74,5 +81,10 @@ ClickEffect: {
 	RadioactiveAura: {
 		Description: Summons a radioactive aura at the mouse position that repeatedly damages and inflicts Rad Poisoning
 		Name: Radioactive Aura
+	}
+
+	AtomSplitting: {
+		Name: Atom Splitting
+		Description: Spawns Plutonium atoms that split into even more homing atoms after a little while
 	}
 }
