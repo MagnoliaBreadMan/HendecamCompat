@@ -43,11 +43,17 @@ Items: {
 		DisplayName: Lycospore Clicker
 		Tooltip: Click on an enemy within range and sight to damage them
 	}
+
+	RadClicker: {
+		Tooltip: ""
+		DisplayName: Rad Clicker
+	}
 }
 
 Projectiles: {
 	UraniumTestScytheProj.DisplayName: Uranium Test Scythe Proj
 	SkyArrow.DisplayName: Sky Arrow
+	MiniRadAura.DisplayName: Mini Rad Aura
 }
 
 DamageClasses.RangedSymphonicDamage.DisplayName: ranged+symphonic damage
@@ -61,7 +67,12 @@ Buffs: {
 
 ClickEffect: {
 	BoomShrooms: {
-		Description: Creates an explosive mushroom mine near the point of the click
+		Description: Creates three explosive mushroom mines near the point of the click
 		Name: Boom Shrooms
+	}
+
+	RadioactiveAura: {
+		Description: Summons a radioactive aura at the mouse position that repeatedly damages and inflicts Rad Poisoning
+		Name: Radioactive Aura
 	}
 }

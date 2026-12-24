@@ -2,6 +2,7 @@
 using ClickerClass.Items;
 using ClickerClass.Items.Weapons.Clickers;
 using HendecamCompat;
+using HendecamMod.Content.Dusts;
 using HendecamMod.Content.Items.Materials;
 using HendecamMod.Content.Items.Placeables;
 using HendecamMod.Content.Projectiles;
@@ -44,7 +45,7 @@ namespace HendecamCompat.Content.Items.Weapons.Clicker
 
             ClickerCompat.SetRadius(Item, 1.925f);
             ClickerCompat.SetColor(Item, Color.OrangeRed);
-            ClickerCompat.SetDust(Item, 6, 100);
+            ClickerCompat.SetDust(Item, ModContent.DustType<LycopiteDust>(), 100);
             ClickerCompat.AddEffect(Item, "HendecamCompat:BoomShrooms");
 
             Item.damage = 11;

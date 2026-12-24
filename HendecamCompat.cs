@@ -10,7 +10,7 @@ using Terraria.ModLoader;
 
 namespace HendecamCompat
 {
-	// Please read https://github.com/tModLoader/tModLoader/wiki/Basic-tModLoader-Modding-Guide#mod-skeleton-contents for more information about the various files in a mod.
+	
 	public class HendecamCompat : Mod
 	{
         public enum PacketID : byte
@@ -27,7 +27,7 @@ namespace HendecamCompat
                 short buffType = reader.ReadInt16();
                 short duration = reader.ReadInt16();
 
-                // Sanity-check the index before touching Main.player
+               
                 if (playerIndex < 0 || playerIndex >= Main.maxPlayers)
                     return;
 
@@ -35,10 +35,10 @@ namespace HendecamCompat
                 if (!target.active || target.dead)
                     return;
 
-                // Apply on whichever machine received this packet
+              
                 target.AddBuff(buffType, duration);
 
-                // If the server received it from a client, relay to all other clients
+               
                 if (Main.netMode == NetmodeID.Server)
                 {
                     ModPacket relay = GetPacket();
