@@ -17,7 +17,8 @@ using Terraria.ModLoader;
 
 namespace HendecamCompat.Content.Projectiles.MaybeReusable;
 
-
+[ExtendsFromMod("ClickerClass")]
+[JITWhenModsEnabled("ClickerClass")]
 public class FissionParticle : ModProjectile
 {
 
